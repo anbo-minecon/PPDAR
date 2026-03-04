@@ -1,0 +1,30 @@
+════════════════════════════════════════════════
+  CÓMO PONER TU LOGO EN SENA PRO
+════════════════════════════════════════════════
+
+1. Copia tu imagen de logo a esta carpeta
+   (assets/img/)
+
+2. Renómbrala como uno de estos nombres:
+      logo.png   ← recomendado
+      logo.svg   ← mejor calidad (vectorial)
+      logo.jpg
+      logo.jpeg
+      logo.webp
+
+3. Listo. El sistema la detecta automáticamente.
+   Aparecerá en:
+      • La pantalla de carga (splash)
+      • La cabecera del menú lateral (sidebar)
+
+────────────────────────────────────────────────
+  TAMAÑO RECOMENDADO DEL LOGO
+────────────────────────────────────────────────
+  • En splash:  se muestra a 86×86 px (círculo)
+  • En sidebar: se muestra a 38×38 px
+  • Formato ideal: PNG con fondo transparente
+    o SVG vectorial
+  • Mínimo recomendado: 200×200 px para que
+    se vea nítido en pantallas de alta densidad
+
+════════════════════════════════════════════════

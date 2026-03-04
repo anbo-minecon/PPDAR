@@ -1,0 +1,17 @@
+# SENA PRO — Reglas Apache
+Options -Indexes
+
+# Proteger archivos sensibles
+<FilesMatch "\.(db|db-wal|db-shm|sql|json|log)$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
+
+# Redirigir raíz a index.php
+DirectoryIndex index.php
+
+# Bloquear acceso a /database desde el navegador
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^database/.*$ - [F,L]
+</IfModule>
